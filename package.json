@@ -1,0 +1,25 @@
+{
+  "name": "banking-dynamodb-agent",
+  "version": "1.0.0",
+  "description": "Context Engineering Agent POC — Banking DynamoDB Read/Analyze/Update/Delete Workflow",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "seed": "ts-node test/seed.ts",
+    "run-agent": "ts-node test/runAgent.ts",
+    "create-tables": "ts-node src/db/createTables.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.600.0",
+    "@aws-sdk/lib-dynamodb": "^3.600.0",
+    "dotenv": "^16.4.5",
+    "winston": "^3.13.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
